@@ -15,7 +15,7 @@ ENTRY = (
     "each scene's light, grade, sound, camera.\n"
     "S1 Rainy street: Milo shelters under an awning. Wide, cool blue, dim. "
     "Sound: rain, thunder.\n"
-    "S2 Alley: Milo follows a warm flicker. Tracking, teal, flicker. "
+    "S2 Alley: Milo trails a warm flicker. Tracking, teal, flicker. "
     "Sound: rain softens, hum begins.\n"
     "S3 Bridge: Milo crosses, lantern swinging. Low, mist, flicker. "
     "Sound: hum grows, rain fades.\n"
